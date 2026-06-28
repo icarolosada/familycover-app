@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">FamilyCover app icon</title>
+  <rect width="512" height="512" rx="112" fill="#0f1b2f"/>
+  <path fill="#ffffff" d="M136 150c0-22 18-40 40-40h160c22 0 40 18 40 40v212c0 22-18 40-40 40H176c-22 0-40-18-40-40V150z"/>
+  <path fill="#dbeafe" d="M160 176h192v186c0 9-7 16-16 16H176c-9 0-16-7-16-16V176z"/>
+  <path fill="#2563eb" d="M176 110h160c22 0 40 18 40 40v38H136v-38c0-22 18-40 40-40z"/>
+  <circle cx="204" cy="250" r="28" fill="#f97316"/>
+  <circle cx="284" cy="250" r="28" fill="#ec4899"/>
+  <path fill="#0f766e" d="M178 322c0-19 15-34 34-34h88c19 0 34 15 34 34v28H178v-28z"/>
+  <path fill="#ffffff" d="M209 343l-19-19 13-13 6 6 28-28 13 13-41 41z"/>
+</svg>

@@ -1,0 +1,88 @@
+{
+  "config": {
+    "name": "Demo agosto 2026",
+    "start": "2026-08-01",
+    "end": "2026-08-31",
+    "month": "2026-08",
+    "annualStart": "2026-08"
+  },
+  "leo": [
+    {
+      "start": "2026-08-03",
+      "end": "2026-08-07",
+      "type": "Vacaciones verano",
+      "comment": "Demo Leo semana 1"
+    },
+    {
+      "start": "2026-08-10",
+      "end": "2026-08-14",
+      "type": "Vacaciones verano",
+      "comment": "Demo Leo semana 2"
+    },
+    {
+      "start": "2026-08-17",
+      "end": "2026-08-21",
+      "type": "Vacaciones verano",
+      "comment": "Demo Leo semana 3"
+    }
+  ],
+  "iria": [
+    {
+      "start": "2026-08-03",
+      "end": "2026-08-07",
+      "type": "Centro cerrado",
+      "comment": "Demo Iria semana 1"
+    },
+    {
+      "start": "2026-08-17",
+      "end": "2026-08-21",
+      "type": "Centro cerrado",
+      "comment": "Demo Iria semana 3"
+    },
+    {
+      "start": "2026-08-24",
+      "end": "2026-08-28",
+      "type": "Centro cerrado",
+      "comment": "Demo Iria semana 4"
+    }
+  ],
+  "icaro": [
+    {
+      "start": "2026-08-19",
+      "end": "2026-08-19",
+      "type": "Festivo laboral",
+      "comment": "Festivo local"
+    }
+  ],
+  "rebeca": [
+    {
+      "start": "2026-08-15",
+      "end": "2026-08-15",
+      "type": "Festivo laboral",
+      "comment": "Festivo nacional"
+    }
+  ],
+  "soluciones": [
+    {
+      "start": "2026-08-03",
+      "end": "2026-08-07",
+      "solution": "Abuelos",
+      "affects": "Leo + Iria",
+      "comment": "Semana cubierta por abuelos"
+    },
+    {
+      "start": "2026-08-10",
+      "end": "2026-08-14",
+      "solution": "Campamento",
+      "affects": "Leo",
+      "comment": "Leo cubierto, Iria no aplica"
+    },
+    {
+      "start": "2026-08-24",
+      "end": "2026-08-28",
+      "solution": "Canguro",
+      "affects": "Iria",
+      "comment": "Cobertura para Iria"
+    }
+  ]
+}
