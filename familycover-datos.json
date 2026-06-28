@@ -1,0 +1,670 @@
+{
+  "config": {
+    "name": "",
+    "start": "2026-09-01",
+    "end": "2027-08-31",
+    "month": "2027-05",
+    "annualStart": "2026-09"
+  },
+  "leo": [
+    {
+      "start": "2026-09-02",
+      "end": "2026-09-09",
+      "type": "Antes de inicio de curso",
+      "comment": "Leo empieza el curso el 10/09/2026"
+    },
+    {
+      "start": "2026-09-29",
+      "end": "2026-09-29",
+      "type": "Pendiente de confirmar",
+      "comment": "Posible festivo local de Armilla / San Miguel. Revisar calendario de Leo"
+    },
+    {
+      "start": "2026-10-12",
+      "end": "2026-10-12",
+      "type": "Festivo nacional",
+      "comment": "Fiesta Nacional de España"
+    },
+    {
+      "start": "2026-11-02",
+      "end": "2026-11-02",
+      "type": "Festivo trasladado",
+      "comment": "Traslado de Todos los Santos"
+    },
+    {
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "type": "Festivo trasladado",
+      "comment": "Traslado del Día de la Constitución"
+    },
+    {
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "type": "Festivo nacional",
+      "comment": "Inmaculada Concepción"
+    },
+    {
+      "start": "2026-12-23",
+      "end": "2027-01-06",
+      "type": "Vacaciones Navidad",
+      "comment": "Vacaciones de Navidad de Leo"
+    },
+    {
+      "start": "2027-02-26",
+      "end": "2027-02-26",
+      "type": "Día no lectivo",
+      "comment": "Día de la Comunidad Educativa"
+    },
+    {
+      "start": "2027-03-01",
+      "end": "2027-03-01",
+      "type": "Festivo trasladado",
+      "comment": "Traslado del Día de Andalucía"
+    },
+    {
+      "start": "2027-03-22",
+      "end": "2027-03-26",
+      "type": "Vacaciones Semana Santa",
+      "comment": "Semana Santa de Leo"
+    },
+    {
+      "start": "2027-05-27",
+      "end": "2027-05-27",
+      "type": "Pendiente de confirmar",
+      "comment": "Corpus Christi pendiente de confirmar para Leo"
+    },
+    {
+      "start": "2027-05-28",
+      "end": "2027-05-28",
+      "type": "Día no lectivo provincial",
+      "comment": "Día no lectivo provincial"
+    },
+    {
+      "start": "2027-06-23",
+      "end": "2027-07-28",
+      "type": "Vacaciones verano",
+      "comment": "Leo termina el curso el 22/06/2027. Verano hasta nueva planificación"
+    },
+    {
+      "start": "2027-07-31",
+      "end": "2027-08-31",
+      "type": "Vacaciones verano",
+      "comment": "Leo termina el curso el 22/06/2027. Verano hasta nueva planificación"
+    },
+    {
+      "start": "2026-08-31",
+      "end": "2026-08-31",
+      "type": "Día añadido manualmente",
+      "comment": "Añadido desde vista diaria"
+    },
+    {
+      "start": "2026-06-23",
+      "end": "2026-08-31",
+      "type": "Vacaciones verano",
+      "comment": "Vacaciones de verano"
+    },
+    {
+      "start": "2026-06-22",
+      "end": "2026-06-22",
+      "type": "Vacaciones verano",
+      "comment": "Vacaciones de verano"
+    },
+    {
+      "start": "2026-09-01",
+      "end": "2026-09-01",
+      "type": "Antes de inicio de curso",
+      "comment": "Leo empieza el curso el 10/09/2026"
+    },
+    {
+      "start": "2027-07-29",
+      "end": "2027-07-29",
+      "type": "Vacaciones verano",
+      "comment": "Iria termina el curso el 22/06/2027. Verano hasta nueva planificación"
+    },
+    {
+      "start": "2027-07-30",
+      "end": "2027-07-30",
+      "type": "Vacaciones escolares",
+      "comment": ""
+    }
+  ],
+  "iria": [
+    {
+      "start": "2026-09-02",
+      "end": "2026-09-02",
+      "type": "Antes de inicio de curso",
+      "comment": "Iria empieza el curso el 03/09/2026"
+    },
+    {
+      "start": "2026-09-29",
+      "end": "2026-09-29",
+      "type": "Festivo local",
+      "comment": "Festivo Local"
+    },
+    {
+      "start": "2026-10-12",
+      "end": "2026-10-12",
+      "type": "Festivo nacional",
+      "comment": "Fiesta Nacional de España"
+    },
+    {
+      "start": "2026-11-02",
+      "end": "2026-11-02",
+      "type": "Festivo trasladado",
+      "comment": "Traslado de la Festividad de Todos los Santos"
+    },
+    {
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "type": "Festivo trasladado",
+      "comment": "Lunes siguiente al Día de la Constitución"
+    },
+    {
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "type": "Festivo nacional",
+      "comment": "Inmaculada Concepción"
+    },
+    {
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "type": "No lectivo",
+      "comment": "Día no lectivo"
+    },
+    {
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "type": "Festivo nacional",
+      "comment": "Natividad del Señor"
+    },
+    {
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "type": "No lectivo",
+      "comment": "Día no lectivo"
+    },
+    {
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "type": "Festivo nacional",
+      "comment": "Año Nuevo"
+    },
+    {
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "type": "No lectivo",
+      "comment": "Día no lectivo"
+    },
+    {
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "type": "Festivo nacional",
+      "comment": "Epifanía del Señor"
+    },
+    {
+      "start": "2027-02-26",
+      "end": "2027-02-26",
+      "type": "No lectivo",
+      "comment": "Día de la Comunidad Educativa"
+    },
+    {
+      "start": "2027-03-01",
+      "end": "2027-03-01",
+      "type": "Festivo trasladado",
+      "comment": "Traslado del Día de Andalucía"
+    },
+    {
+      "start": "2027-03-25",
+      "end": "2027-03-25",
+      "type": "Festivo",
+      "comment": "Jueves Santo"
+    },
+    {
+      "start": "2027-03-26",
+      "end": "2027-03-26",
+      "type": "Festivo",
+      "comment": "Viernes Santo"
+    },
+    {
+      "start": "2027-05-27",
+      "end": "2027-05-27",
+      "type": "Pendiente de confirmar",
+      "comment": "Corpus Christi pendiente de confirmar"
+    },
+    {
+      "start": "2027-07-31",
+      "end": "2027-07-31",
+      "type": "Centro cerrado",
+      "comment": "Iria termina el curso el 29/07/2027"
+    },
+    {
+      "start": "2027-08-01",
+      "end": "2027-08-31",
+      "type": "Centro cerrado",
+      "comment": "Agosto 2027: centro cerrado por vacaciones"
+    },
+    {
+      "start": "2027-08-16",
+      "end": "2027-08-16",
+      "type": "Festivo trasladado",
+      "comment": "Traslado festivo nacional. Incluido dentro del cierre de agosto"
+    },
+    {
+      "start": "2026-09-29",
+      "end": "2026-09-29",
+      "type": "Vacaciones escolares",
+      "comment": ""
+    },
+    {
+      "start": "2026-09-01",
+      "end": "2026-09-01",
+      "type": "Antes de inicio de curso",
+      "comment": "Iria empieza el curso el 03/09/2026"
+    }
+  ],
+  "icaro": [
+    {
+      "start": "2026-01-01",
+      "end": "2026-01-01",
+      "type": "Festivo nacional",
+      "comment": "Año Nuevo"
+    },
+    {
+      "start": "2026-01-06",
+      "end": "2026-01-06",
+      "type": "Festivo nacional",
+      "comment": "Epifanía del Señor / Reyes"
+    },
+    {
+      "start": "2026-02-28",
+      "end": "2026-02-28",
+      "type": "Festivo autonómico",
+      "comment": "Día de Andalucía"
+    },
+    {
+      "start": "2026-04-02",
+      "end": "2026-04-02",
+      "type": "Festivo autonómico",
+      "comment": "Jueves Santo"
+    },
+    {
+      "start": "2026-04-03",
+      "end": "2026-04-03",
+      "type": "Festivo nacional",
+      "comment": "Viernes Santo"
+    },
+    {
+      "start": "2026-05-01",
+      "end": "2026-05-01",
+      "type": "Festivo nacional",
+      "comment": "Fiesta del Trabajo"
+    },
+    {
+      "start": "2026-08-15",
+      "end": "2026-08-15",
+      "type": "Festivo nacional",
+      "comment": "Asunción de la Virgen"
+    },
+    {
+      "start": "2026-08-19",
+      "end": "2026-08-19",
+      "type": "Festivo local Málaga",
+      "comment": "Incorporación de Málaga a la Corona de Castilla / Toma de Málaga"
+    },
+    {
+      "start": "2026-09-08",
+      "end": "2026-09-08",
+      "type": "Festivo local Málaga",
+      "comment": "Nuestra Señora de la Victoria"
+    },
+    {
+      "start": "2026-10-12",
+      "end": "2026-10-12",
+      "type": "Festivo nacional",
+      "comment": "Fiesta Nacional de España"
+    },
+    {
+      "start": "2026-11-02",
+      "end": "2026-11-02",
+      "type": "Festivo trasladado",
+      "comment": "Traslado de Todos los Santos"
+    },
+    {
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "type": "Festivo trasladado",
+      "comment": "Traslado del Día de la Constitución"
+    },
+    {
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "type": "Festivo nacional",
+      "comment": "Inmaculada Concepción"
+    },
+    {
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "type": "Festivo nacional",
+      "comment": "Navidad"
+    },
+    {
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "type": "Festivo nacional",
+      "comment": "Año Nuevo"
+    },
+    {
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "type": "Festivo nacional",
+      "comment": "Epifanía del Señor / Reyes"
+    },
+    {
+      "start": "2027-03-01",
+      "end": "2027-03-01",
+      "type": "Festivo autonómico trasladado",
+      "comment": "Día de Andalucía trasladado"
+    },
+    {
+      "start": "2027-03-25",
+      "end": "2027-03-25",
+      "type": "Festivo autonómico",
+      "comment": "Jueves Santo"
+    },
+    {
+      "start": "2027-03-26",
+      "end": "2027-03-26",
+      "type": "Festivo nacional",
+      "comment": "Viernes Santo"
+    },
+    {
+      "start": "2027-05-01",
+      "end": "2027-05-01",
+      "type": "Festivo nacional",
+      "comment": "Fiesta del Trabajo"
+    },
+    {
+      "start": "2027-08-16",
+      "end": "2027-08-16",
+      "type": "Festivo trasladado",
+      "comment": "Asunción de la Virgen trasladada"
+    },
+    {
+      "start": "2027-08-19",
+      "end": "2027-08-19",
+      "type": "Festivo local Málaga",
+      "comment": "Incorporación de Málaga a la Corona de Castilla / Toma de Málaga"
+    },
+    {
+      "start": "2027-09-08",
+      "end": "2027-09-08",
+      "type": "Festivo local Málaga",
+      "comment": "Nuestra Señora de la Victoria"
+    },
+    {
+      "start": "2027-10-12",
+      "end": "2027-10-12",
+      "type": "Festivo nacional",
+      "comment": "Fiesta Nacional de España"
+    },
+    {
+      "start": "2027-11-01",
+      "end": "2027-11-01",
+      "type": "Festivo nacional",
+      "comment": "Todos los Santos"
+    },
+    {
+      "start": "2027-12-06",
+      "end": "2027-12-06",
+      "type": "Festivo nacional",
+      "comment": "Día de la Constitución Española"
+    },
+    {
+      "start": "2027-12-08",
+      "end": "2027-12-08",
+      "type": "Festivo nacional",
+      "comment": "Inmaculada Concepción"
+    },
+    {
+      "start": "2027-12-25",
+      "end": "2027-12-25",
+      "type": "Festivo nacional",
+      "comment": "Navidad"
+    }
+  ],
+  "rebeca": [
+    {
+      "start": "2026-01-01",
+      "end": "2026-01-01",
+      "type": "Festivo nacional",
+      "comment": "Año Nuevo"
+    },
+    {
+      "start": "2026-01-02",
+      "end": "2026-01-02",
+      "type": "Festivo local Granada",
+      "comment": "Día de la Toma"
+    },
+    {
+      "start": "2026-01-06",
+      "end": "2026-01-06",
+      "type": "Festivo nacional",
+      "comment": "Epifanía del Señor / Reyes"
+    },
+    {
+      "start": "2026-02-28",
+      "end": "2026-02-28",
+      "type": "Festivo autonómico",
+      "comment": "Día de Andalucía"
+    },
+    {
+      "start": "2026-04-02",
+      "end": "2026-04-02",
+      "type": "Festivo autonómico",
+      "comment": "Jueves Santo"
+    },
+    {
+      "start": "2026-04-03",
+      "end": "2026-04-03",
+      "type": "Festivo nacional",
+      "comment": "Viernes Santo"
+    },
+    {
+      "start": "2026-05-01",
+      "end": "2026-05-01",
+      "type": "Festivo nacional",
+      "comment": "Fiesta del Trabajo"
+    },
+    {
+      "start": "2026-06-04",
+      "end": "2026-06-04",
+      "type": "Festivo local Granada",
+      "comment": "Corpus Christi"
+    },
+    {
+      "start": "2026-08-15",
+      "end": "2026-08-15",
+      "type": "Festivo nacional",
+      "comment": "Asunción de la Virgen"
+    },
+    {
+      "start": "2026-10-12",
+      "end": "2026-10-12",
+      "type": "Festivo nacional",
+      "comment": "Fiesta Nacional de España"
+    },
+    {
+      "start": "2026-11-02",
+      "end": "2026-11-02",
+      "type": "Festivo trasladado",
+      "comment": "Traslado de Todos los Santos"
+    },
+    {
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "type": "Festivo trasladado",
+      "comment": "Traslado del Día de la Constitución"
+    },
+    {
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "type": "Festivo nacional",
+      "comment": "Inmaculada Concepción"
+    },
+    {
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "type": "Festivo nacional",
+      "comment": "Navidad"
+    },
+    {
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "type": "Festivo nacional",
+      "comment": "Año Nuevo"
+    },
+    {
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "type": "Festivo local Granada",
+      "comment": "Día de la Toma"
+    },
+    {
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "type": "Festivo nacional",
+      "comment": "Epifanía del Señor / Reyes"
+    },
+    {
+      "start": "2027-03-01",
+      "end": "2027-03-01",
+      "type": "Festivo autonómico trasladado",
+      "comment": "Día de Andalucía trasladado"
+    },
+    {
+      "start": "2027-03-25",
+      "end": "2027-03-25",
+      "type": "Festivo autonómico",
+      "comment": "Jueves Santo"
+    },
+    {
+      "start": "2027-03-26",
+      "end": "2027-03-26",
+      "type": "Festivo nacional",
+      "comment": "Viernes Santo"
+    },
+    {
+      "start": "2027-05-01",
+      "end": "2027-05-01",
+      "type": "Festivo nacional",
+      "comment": "Fiesta del Trabajo"
+    },
+    {
+      "start": "2027-05-27",
+      "end": "2027-05-27",
+      "type": "Festivo local Granada",
+      "comment": "Corpus Christi"
+    },
+    {
+      "start": "2027-08-16",
+      "end": "2027-08-16",
+      "type": "Festivo trasladado",
+      "comment": "Asunción de la Virgen trasladada"
+    },
+    {
+      "start": "2027-10-12",
+      "end": "2027-10-12",
+      "type": "Festivo nacional",
+      "comment": "Fiesta Nacional de España"
+    },
+    {
+      "start": "2027-11-01",
+      "end": "2027-11-01",
+      "type": "Festivo nacional",
+      "comment": "Todos los Santos"
+    },
+    {
+      "start": "2027-12-06",
+      "end": "2027-12-06",
+      "type": "Festivo nacional",
+      "comment": "Día de la Constitución Española"
+    },
+    {
+      "start": "2027-12-08",
+      "end": "2027-12-08",
+      "type": "Festivo nacional",
+      "comment": "Inmaculada Concepción"
+    },
+    {
+      "start": "2027-12-25",
+      "end": "2027-12-25",
+      "type": "Festivo nacional",
+      "comment": "Navidad"
+    }
+  ],
+  "soluciones": [
+    {
+      "start": "2026-06-22",
+      "end": "2026-06-26",
+      "solution": "Abuelos",
+      "affects": "Leo",
+      "comment": ""
+    },
+    {
+      "start": "2026-06-29",
+      "end": "2026-08-31",
+      "solution": "Vacaciones Rebeca",
+      "affects": "Leo",
+      "comment": "Un mes sin sueldo"
+    },
+    {
+      "start": "2026-09-01",
+      "end": "2026-09-04",
+      "solution": "Vacaciones Icaro",
+      "affects": "Leo",
+      "comment": ""
+    },
+    {
+      "start": "2026-09-01",
+      "end": "2026-09-02",
+      "solution": "Vacaciones Icaro",
+      "affects": "Leo",
+      "comment": ""
+    },
+    {
+      "start": "2026-09-02",
+      "end": "2026-09-02",
+      "solution": "Vacaciones Icaro",
+      "affects": "Leo",
+      "comment": "Añadido desde vista diaria"
+    },
+    {
+      "start": "2026-09-01",
+      "end": "2026-09-01",
+      "solution": "Vacaciones Icaro",
+      "affects": "Leo",
+      "comment": "Añadido desde vista diaria"
+    },
+    {
+      "start": "2026-09-01",
+      "end": "2026-09-02",
+      "solution": "Vacaciones Icaro",
+      "affects": "Leo + Iria",
+      "comment": ""
+    },
+    {
+      "start": "2027-06-28",
+      "end": "2027-07-31",
+      "solution": "Campamento",
+      "affects": "Leo",
+      "comment": "Si no le dan a rebeca el mes"
+    },
+    {
+      "start": "2027-08-01",
+      "end": "2027-08-31",
+      "solution": "Vacaciones Rebeca",
+      "affects": "Leo + Iria",
+      "comment": ""
+    }
+  ]
+}
